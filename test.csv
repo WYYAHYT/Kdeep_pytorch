@@ -1,0 +1,5 @@
+complex_name,protein_path,ligand_description
+rank1,./data/FABPs/protein_no_ligands.pdb,C(=O)(C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)O
+rank2,./data/FABPs/protein_no_ligands.pdb,C(=O)(C(C(C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)O
+rank3,./data/FABPs/protein_no_ligands.pdb,C(=O)(C(C(C(F)(F)F)(F)F)(F)F)O
+

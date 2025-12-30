@@ -1,0 +1,5 @@
+complex_name,protein_path,ligand_description
+1HW7_9554_test,./data/FABPs/1HW7.pdb,C(=O)(C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)O
+1HW7_9555_test,./data/FABPs/1HW7.pdb,C(=O)(C(C(C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)O
+1LFO_9777_test,./data/FABPs/1LFO.pdb,C(=O)(C(C(C(F)(F)F)(F)F)(F)F)O
+
